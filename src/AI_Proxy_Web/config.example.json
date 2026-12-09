@@ -110,6 +110,10 @@
       "Id": 4, "Order": 4, "Provider": "MiniMax", "Type": "问答模型", "ModelName":"MiniMax-Text-01", "DisplayName": "MiniMax", "Description": "MiniMax-Text-01，最新版本，专业类写作能力很强，创意类头脑风暴能力也不错，国产能力第一梯队，支持Function Call最好的国产模型。支持100万上下文。",
       "MaxTokens": 8000, "CanUseFunction": true, "CanProcessImage": true, "Hidden": true
     },
+    "MiniMax-M4": {
+      "Id": 232, "Order": 232, "Provider": "MiniMaxChat", "Type": "推理模型", "ModelName":"MiniMax-M4", "VisionModelName":"MiniMax-M4", "DisplayName": "MiniMax M4", "Description": "MiniMax M4，支持 100 万 Token 上下文及图文对话。",
+      "MaxTokens": 32000, "CanProcessImage": true
+    },
     "MiniMax-M1": {
       "Id": 131, "Order": 131, "Provider": "MiniMax", "Type": "推理模型", "ModelName":"MiniMax-M1", "DisplayName": "MiniMax M1", "Description": "MiniMax-M1，支持100万上下文的推理模型。",
       "MaxTokens": 32000, "CanUseFunction": true, "Hidden": true
@@ -319,6 +323,11 @@
       "Host": "https://api.minimax.chat/v1/",
       "Key":  "",
       "GroupId": ""
+    },
+    "MiniMaxChat": {
+      "Api": "OpenAI",
+      "Host": "https://api.minimax.cn/v1/",
+      "Inherit": "MiniMax"
     },
     "MiniMaxImage": {
       "Api": "MiniMaxImage",
